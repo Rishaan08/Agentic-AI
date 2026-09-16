@@ -79,6 +79,8 @@ dependencies = [
     "google-genai>=1.75.0",
     "resend>=2.32.2",
     "ddgs>=9.14.4",
+    "crewai>=1.15.21",
+    "crewai-tools>=1.15.21",
 ]
 
 [dependency-groups]
